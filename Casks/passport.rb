@@ -1,8 +1,8 @@
 # Written by passport-desktop's release workflow (scripts/homebrew.sh).
 # Edits here are replaced on the next release.
 cask "passport" do
-  version "2.3.0-rc.14"
-  sha256 "a6e10054cb37770c73d662523bbfe5d9bc81906c7c4e9af59a986213951522a8"
+  version "2.3.0-rc.15"
+  sha256 "ef4e6b814124d15e9816bf6861b630dc913ac2f596defe0ca27c73e073d912b6"
 
   url "https://github.com/libatomic/passport-releases/releases/download/v#{version}/Passport-#{version}-arm64.dmg"
   name "Passport"
