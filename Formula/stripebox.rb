@@ -3,27 +3,27 @@
 class Stripebox < Formula
   desc "Stripe simulator for testing billing without Stripe"
   homepage "https://github.com/libatomic/passport-releases"
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.7.0/stripebox-0.7.0-darwin-arm64.tar.gz"
-      sha256 "2906e4c1f6049ea977702658babe44b79e15ba6c2b71495600c4fa9bc44d9f3e"
+      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.8.0/stripebox-0.8.0-darwin-arm64.tar.gz"
+      sha256 "7d761e0055aee5eba0ba326a1aace2b2e8a9f25f5bea7392f0ac7c2bcdbabe0e"
     end
     on_intel do
-      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.7.0/stripebox-0.7.0-darwin-amd64.tar.gz"
-      sha256 "125334b483b82051cf39b259b357a8ff52ef614f2a1c9934136b75155bf6b597"
+      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.8.0/stripebox-0.8.0-darwin-amd64.tar.gz"
+      sha256 "1bd53999bcf954d7ccaee5b79c7d8768e8cf97c57c6c0368f4700183d9ccff14"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.7.0/stripebox-0.7.0-linux-arm64.tar.gz"
-      sha256 "1551ca8d7c9f6fad40344f1c54f06158ceccaaffec4b786308ed49ece3835fe2"
+      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.8.0/stripebox-0.8.0-linux-arm64.tar.gz"
+      sha256 "81c812cc597e6acdd5187830ce49e6e6ad729dd801e0ced703694873c12f7a66"
     end
     on_intel do
-      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.7.0/stripebox-0.7.0-linux-amd64.tar.gz"
-      sha256 "8a0e84c35aa9e3735532c9698d05be13cc3d844372dbbd0f763124f6d9cb888f"
+      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.8.0/stripebox-0.8.0-linux-amd64.tar.gz"
+      sha256 "936cb1c2eec74f24287418a3cc5703ffd20373b227870a41006379c245b8abdc"
     end
   end
 
