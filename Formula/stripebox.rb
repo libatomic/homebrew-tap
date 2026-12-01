@@ -3,27 +3,27 @@
 class Stripebox < Formula
   desc "Stripe simulator for testing billing without Stripe"
   homepage "https://github.com/libatomic/passport-releases"
-  version "0.9.1"
+  version "0.10.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.9.1/stripebox-0.9.1-darwin-arm64.tar.gz"
-      sha256 "e304d30a5682ec2eb9a4b695a646e60959703e8808c9d641e033465e6405eee7"
+      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.10.0/stripebox-0.10.0-darwin-arm64.tar.gz"
+      sha256 "378db9c3f3b7e021e4fffb928c737bc6bc10502acbfc21483f590f0f3bfcdf02"
     end
     on_intel do
-      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.9.1/stripebox-0.9.1-darwin-amd64.tar.gz"
-      sha256 "a87c9edf97ccc6fd092bf952ea4ba3289e1ce2bced32817d7133bdc979d7a55e"
+      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.10.0/stripebox-0.10.0-darwin-amd64.tar.gz"
+      sha256 "f1a6dd161581e90eb8a454e11140f0ec7cc10d3adf2f649c02f4538148063feb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.9.1/stripebox-0.9.1-linux-arm64.tar.gz"
-      sha256 "232084889a1c59179e4b2ebf2429475c4a69caef7ac5ced2e9886488b7741583"
+      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.10.0/stripebox-0.10.0-linux-arm64.tar.gz"
+      sha256 "71bf5f7d8f759e322fcd0cb4f4f4be7606355002f312ce86c207eae21f2c4d1e"
     end
     on_intel do
-      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.9.1/stripebox-0.9.1-linux-amd64.tar.gz"
-      sha256 "91b15bb0c80edf5f3df13c87c10ac28cfea8ee283a54b44ecb4f9e62802d9afc"
+      url "https://github.com/libatomic/passport-releases/releases/download/stripebox-v0.10.0/stripebox-0.10.0-linux-amd64.tar.gz"
+      sha256 "183ed4feb3108742b0e06e42985bdd6a1bf7086be48e07ccfb35ead058a61197"
     end
   end
 
