@@ -5,16 +5,16 @@ class Passport < Formula
   homepage "https://github.com/libatomic/passport-releases"
   # A url outside on_linux, so the formula also loads on macOS (Homebrew
   # reads every formula in the tap there); depends_on stops an install.
-  url "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.21/passport-2.3.0-rc.21-linux-amd64.tar.gz"
-  version "2.3.0-rc.21"
-  sha256 "3f5310d8dcb4fb01875d07cf748b1154ec389300caec019ae776f81f76f651e6"
+  url "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.22/passport-2.3.0-rc.22-linux-amd64.tar.gz"
+  version "2.3.0-rc.22"
+  sha256 "33c86b67400eae241691cf6adc2a1d6dc43e7de5df294022bdfee0136a6cda35"
 
   depends_on :linux
 
   on_linux do
     on_arm do
-      url "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.21/passport-2.3.0-rc.21-linux-arm64.tar.gz"
-      sha256 "0de3371882a940c4fbce300cd7052fd3cb9db313d95581ae4696c931dae2c9db"
+      url "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.22/passport-2.3.0-rc.22-linux-arm64.tar.gz"
+      sha256 "59ae119513931b141ecd81d068310b9400fe50356be907fd3d42739f3326ae4b"
     end
   end
 
